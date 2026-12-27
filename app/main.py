@@ -7,6 +7,7 @@ Features:
 - Student shoutout wall (/api/notes)
 - Health & readiness endpoints (/health, /ready)
 - Real Prometheus metrics endpoint (/metrics)
+- Some code change
 """
 
 import os
